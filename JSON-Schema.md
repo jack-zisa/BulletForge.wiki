@@ -207,39 +207,7 @@ Let's break this one down, ignoring what we have already covered.
 		"lifetime": 2500.0
 	  }
 	},
-	{
-	  "offset": {
-		"offset": [
-		  10.0,
-		  -10.0
-		]
-	  },
-	  "bullet": {
-		"lifetime": 2500.0
-	  }
-	},
-	{
-	  "offset": {
-		"offset": [
-		  -10.0,
-		  10.0
-		]
-	  },
-	  "bullet": {
-		"lifetime": 2500.0
-	  }
-	},
-	{
-	  "offset": {
-		"offset": [
-		  -10.0,
-		  -10.0
-		]
-	  },
-	  "bullet": {
-		"lifetime": 2500.0
-	  }
-	}
+	...
   ],
   "type": "group"
 }
